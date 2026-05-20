@@ -1,0 +1,13 @@
+text,label
+"Your account has been suspended. Click here immediately.",phishing
+"Win a free iPhone now!",phishing
+"Update your bank details urgently.",phishing
+"Your password has expired. Reset now.",phishing
+"Congratulations! You won a lottery prize.",phishing
+"Verify your PayPal account immediately.",phishing
+"Meeting scheduled for tomorrow.",safe
+"Project submission deadline is Friday.",safe
+"Lunch at 1 PM?",safe
+"Invoice attached for your review.",safe
+"Team meeting moved to Monday.",safe
+"Please review the attached report.",safe
